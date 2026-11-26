@@ -1,6 +1,6 @@
 Hi, I'm **Rysz** - a data storage and open source enthusiast from Europe.
 
-My primary interests are filesystems, parity mechanisms and secure drive erasure.
+My primary interests are filesystems, secure drive erasure and data integrity mechanisms.
 
 Formerly a developer in the Unraid OS sphere, my open-source plugins were used on more than 80,000 servers.
 
