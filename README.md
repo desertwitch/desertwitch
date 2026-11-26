@@ -2,7 +2,7 @@ Hi, I'm **Rysz** - a data storage and open source enthusiast from Europe.
 
 My primary interests are filesystems, parity mechanisms and secure drive erasure.
 
-Formerly a developer in the Unraid OS sphere, my open-source plugins enhanced more than 80,000 servers.
+Formerly a developer in the Unraid OS sphere, my open-source plugins were used on more than 80,000 servers.
 
 Nowadays I mostly work on [nwipe](https://github.com/martijnvanbrummelen/nwipe), but also maintain several Go tools and like to tinker with UPS device management.
 
